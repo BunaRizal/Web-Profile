@@ -38,8 +38,8 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body id="top">
   <a href="#daftar-tautan" class="skip-link">Langsung ke daftar tautan</a>
@@ -75,13 +75,17 @@
       <div class="postcard-sky" aria-hidden="true">
         <svg class="sky-art" viewBox="0 0 600 130" preserveAspectRatio="none" focusable="false">
           <g class="sky-sun">
-            <circle cx="475" cy="78" r="46" fill="#FFF3D6" fill-opacity="0.88"></circle>
+            <circle cx="465" cy="78" r="44" fill="#FFF3D6" fill-opacity="0.88"></circle>
           </g>
           <g class="sky-wave-back">
-            <path d="M-20 104 Q140 84 290 100 T620 94 L620 135 L-20 135 Z" fill="#110D18" fill-opacity="0.34"></path>
+            <g class="sky-wave-back-loop">
+              <path d="M0 100 Q150 82 300 100 Q450 118 600 100 Q750 82 900 100 Q1050 118 1200 100 Q1350 82 1500 100 Q1650 118 1800 100 L1800 135 L0 135 Z" fill="#110D18" fill-opacity="0.34"></path>
+            </g>
           </g>
           <g class="sky-wave-front">
-            <path d="M-20 116 Q210 104 410 114 T620 110 L620 135 L-20 135 Z" fill="#110D18" fill-opacity="0.65"></path>
+            <g class="sky-wave-front-loop">
+              <path d="M0 112 Q150 124 300 112 Q450 100 600 112 Q750 124 900 112 Q1050 100 1200 112 Q1350 124 1500 112 Q1650 100 1800 112 L1800 135 L0 135 Z" fill="#110D18" fill-opacity="0.65"></path>
+            </g>
           </g>
         </svg>
       </div>
@@ -113,6 +117,7 @@
     <section class="bio-section reveal-item" aria-labelledby="spotlight-heading">
       <div class="section-head-row">
         <h2 id="spotlight-heading" class="section-label">Sorotan Utama</h2>
+        <span class="section-index" aria-hidden="true">01</span>
       </div>
 
       <a
@@ -134,6 +139,7 @@
     <section class="bio-section reveal-item" id="sosmed" aria-labelledby="sosmed-heading">
       <div class="section-head-row">
         <h2 id="sosmed-heading" class="section-label">Sosial Media</h2>
+        <span class="section-index" aria-hidden="true">02</span>
       </div>
 
       <ul class="social-grid">
@@ -230,6 +236,7 @@
     <section class="bio-section reveal-item" id="kontak" aria-labelledby="kontak-heading">
       <div class="section-head-row">
         <h2 id="kontak-heading" class="section-label">Kontak Langsung</h2>
+        <span class="section-index" aria-hidden="true">03</span>
       </div>
 
       <div class="contact-grid">
